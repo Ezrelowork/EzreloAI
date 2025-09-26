@@ -7,11 +7,5 @@
       "src": "/(.*)",
       "dest": "/index.html"
     }
-  ],
-  "env": {
-    "VITE_SQUARE_APPLICATION_ID": "@square_application_id",
-    "VITE_SQUARE_LOCATION_ID": "@square_location_id",
-    "VITE_GOOGLE_SHEETS_API_KEY": "@google_sheets_api_key",
-    "VITE_GOOGLE_SHEETS_SPREADSHEET_ID": "@google_sheets_spreadsheet_id"
-  }
+  ]
 }
