@@ -6,7 +6,7 @@ A simplified version of Ezrelo with just the Splash page and Client Dashboard, d
 
 - ✅ **Splash Page** - Landing page with user type selection
 - ✅ **Client Dashboard** - Form for collecting move details and payment
-- ✅ **Payment Integration** - Ready for Stripe/PayPal/Gumroad
+- ✅ **Payment Integration** - Ready for Square/PayPal/Gumroad
 - ✅ **Data Collection** - Form submission to API endpoint
 - ✅ **Responsive Design** - Works on desktop and mobile
 - ✅ **Cyberpunk Theme** - Matches your existing design
@@ -36,13 +36,14 @@ A simplified version of Ezrelo with just the Splash page and Client Dashboard, d
    - Deploy automatically
 
 2. **Set environment variables:**
-   - `VITE_STRIPE_PUBLISHABLE_KEY` - Your Stripe publishable key
+   - `VITE_SQUARE_APPLICATION_ID` - Your Square Application ID
+   - `VITE_SQUARE_LOCATION_ID` - Your Square Location ID
    - `VITE_GOOGLE_SHEETS_API_KEY` - Google Sheets API key (optional)
    - `VITE_GOOGLE_SHEETS_SPREADSHEET_ID` - Google Sheets ID (optional)
 
 3. **Configure payment processing:**
-   - Set up Stripe account
-   - Add webhook endpoints
+   - Set up Square account
+   - Create Square application
    - Test payment flow
 
 ## File Structure
@@ -74,17 +75,18 @@ vercel-project/
 ## Next Steps
 
 1. **Add your logo** to `public/logo.png`
-2. **Set up payment processing** (Stripe recommended)
+2. **Set up payment processing** (Square recommended)
 3. **Configure data collection** (Google Sheets or email)
 4. **Test the complete flow**
 5. **Deploy and start making money!**
 
 ## Payment Integration Options
 
-### Stripe (Recommended)
-- Most popular payment processor
+### Square (Recommended)
+- Great for small businesses
 - Easy integration
 - Good documentation
+- Lower transaction fees
 
 ### PayPal
 - Alternative payment method
