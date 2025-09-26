@@ -1,6 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
-import { Users, ArrowRight, Building2, ArrowUpRight } from "lucide-react";
+import { Users, ArrowRight, Building2 } from "lucide-react";
 import { useLocation } from "wouter";
 import CyberpunkBackground from "@/components/cyberpunk-background";
 
@@ -11,10 +10,6 @@ export default function UserTypeSplash() {
     setLocation("/client-dashboard");
   };
 
-  const handleAgentPath = () => {
-    console.log("🚀 Navigating to agent dashboard...");
-    setLocation("/agent-dashboard");
-  };
 
   return (
     <div className="min-h-screen relative overflow-hidden bg-black">

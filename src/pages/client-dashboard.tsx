@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react';
+import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -33,7 +33,7 @@ export default function ClientDashboard() {
     householdSize: '',
     budget: '',
     moveType: 'residential',
-    priorityServices: []
+    priorityServices: ''
   });
   const [paymentSuccess, setPaymentSuccess] = useState(false);
   
@@ -43,14 +43,6 @@ export default function ClientDashboard() {
     setFormData(prev => ({ ...prev, [field]: value }));
   };
 
-  const handleShowPayment = () => {
-    const isDesktop = typeof window !== 'undefined' && window.innerWidth >= 1280;
-    if (isDesktop) {
-      setShowPayForm(true);
-    } else {
-      setShowPayForm(true);
-    }
-  };
 
   const handlePurchase = async () => {
     setIsPurchasing(true);
